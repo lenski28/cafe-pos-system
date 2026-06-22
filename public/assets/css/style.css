@@ -1,0 +1,140 @@
+:root {
+    --pos-ink: #20302a;
+    --pos-accent: #b66d38;
+    --pos-soft: #f7efe3;
+    --pos-line: #e5ddd1;
+}
+
+body {
+    background: #f6f7f5;
+    color: #1f2925;
+}
+
+.bg-pos {
+    background: var(--pos-ink);
+}
+
+.stat-card {
+    border: 1px solid var(--pos-line);
+    border-radius: 8px;
+    background: #fff;
+    min-height: 116px;
+}
+
+.stat-icon {
+    width: 42px;
+    height: 42px;
+    display: inline-grid;
+    place-items: center;
+    border-radius: 8px;
+    background: var(--pos-soft);
+    color: var(--pos-accent);
+}
+
+.app-panel {
+    border: 1px solid var(--pos-line);
+    border-radius: 8px;
+    background: #fff;
+}
+
+.product-card {
+    border: 1px solid var(--pos-line);
+    border-radius: 8px;
+    background: #fff;
+    min-height: 220px;
+    cursor: pointer;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(31, 41, 37, .08);
+}
+
+.product-card.unavailable {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.product-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+    background: var(--pos-soft);
+}
+
+.cart-table td,
+.cart-table th {
+    vertical-align: middle;
+}
+
+.qty-control {
+    width: 92px;
+}
+
+.receipt-paper {
+    width: 80mm;
+    max-width: 100%;
+    margin: 0 auto;
+    background: #fff;
+    color: #000;
+    font: 12px/1.35 "Courier New", monospace;
+    padding: 10px;
+}
+
+.receipt-paper.receipt-58 {
+    width: 58mm;
+}
+
+.receipt-paper hr {
+    border: 0;
+    border-top: 1px dashed #000;
+    opacity: 1;
+}
+
+.barcode-text {
+    font-family: "Libre Barcode 39", "Courier New", monospace;
+    letter-spacing: 2px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.low-stock {
+    color: #b54708;
+    font-weight: 600;
+}
+
+.out-stock {
+    color: #b42318;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .pos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media print {
+    body {
+        background: #fff;
+    }
+    .no-print,
+    .navbar,
+    main > :not(.print-area) {
+        display: none !important;
+    }
+    main {
+        padding: 0 !important;
+    }
+    .print-area {
+        display: block !important;
+    }
+    .receipt-paper {
+        width: 80mm;
+        box-shadow: none;
+        margin: 0;
+        padding: 0;
+    }
+}

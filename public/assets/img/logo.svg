@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="Bean and Bite Cafe">
+  <rect width="160" height="160" rx="24" fill="#20302a"/>
+  <circle cx="80" cy="80" r="52" fill="#f3c98b"/>
+  <path d="M50 82c0-22 15-40 34-40 16 0 28 12 28 27 0 24-22 43-43 43-12 0-19-11-19-30z" fill="#7a4428"/>
+  <path d="M70 45c-8 19-7 41 4 66" fill="none" stroke="#f8e6c8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M105 86h16c7 0 12 5 12 12s-5 12-12 12h-17" fill="none" stroke="#20302a" stroke-width="8" stroke-linecap="round"/>
+</svg>
